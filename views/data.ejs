@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Learn Python | Data Management</title>
+    <link rel="stylesheet" href="/styles/lessonstyle.css">
+    <link rel="icon" href="/images/logo.ico" type="image/x-icon">
+    <script src="/scripts/lesson.js" type="module" defer></script>
+    <script src="/scripts/redirect.js" type="module" defer></script>
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <button id="back-btn" class="home-btn">
+                <span id="back-icon" class="user-icon"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFD43B"><path d="M760-200v-160q0-50-35-85t-85-35H273l144 144-57 56-240-240 240-240 57 56-144 144h367q83 0 141.5 58.5T840-360v160h-80Z"/></svg></span>
+                <span id="back-name">Back</span>
+            </button>
+        </div>
+        <h1>Learn Python | Data Management</h1>
+        <h3>Choose a subsection:</h3>
+    </header>
+
+    <main>
+        <section>
+            <h2>1. Reading and Writing Files</h2>
+            <p>Learn how to handle text and binary files in Python using built-in functions for reading, writing, and updating data stored locally.</p>
+            <a href="/data/lesson?section=data&subsection=files" class="button">Learn</a>
+        </section>
+
+        <section>
+            <h2>2. Working with CSV and JSON</h2>
+            <p>Understand how to manage structured data formats like CSV (spreadsheets) and JSON (APIs) using Python’s powerful standard libraries.</p>
+            <a href="/data/lesson?section=data&subsection=csv_json" class="button">Learn</a>
+        </section>
+
+        <section>
+            <h2>3. Using Databases in Python</h2>
+            <p>Get hands-on with connecting Python to databases like SQLite and MySQL, performing queries, and organizing persistent data efficiently.</p>
+            <a href="/data/lesson?section=data&subsection=databases" class="button">Learn</a>
+        </section>
+        <section id="revision-content">
+            <h2>4. Revision Content</h2>
+            <p>Strengthen your knowledge with this revisionary lesson. We have included extra content that focuses on the whole section.</p>
+            <a href="/data/lesson?section=data&subsection=datarevision" class="button">Learn</a>
+        </section>
+        <section>
+            <h2>Revision Quiz</h2>
+            <p>Test and strengthen your knowledge with this revision quiz.</p>
+            <div class="tooltip-wrapper" id="tooltipWrapper">
+                <button id="data-revision" class="button" disabled>Start</button>
+                <div class="tooltip" id="myTooltip">You must attempt all lessons' quizes at least once to attempt the Revision Quiz</div>
+            </div>
+        </section>
+    </main>
+    <div id="loader" class="loader-overlay">
+        <div class="spinner"></div>
+    </div>
+    <div id="messageBoxOverlay">
+        <div id="messageBox">
+          <div id="messageBoxTitle"></div>
+          <div id="messageBoxMessage"></div>
+          <div id="messageBoxButtons"></div>
+        </div>
+    </div>
+</body>
+</html>

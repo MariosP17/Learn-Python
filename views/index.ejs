@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learn Python | Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/styles/style.css" rel="stylesheet">
+  <link rel="icon" href="/images/logo.ico" type="image/x-icon">
+  <script src="/scripts/script.js" type="module" defer></script>
+</head>
+<body>
+  <div id="starter">
+    <div class="top-bar">
+        <button id="login-btn">Login</button>
+        <button id="user-btn" class="user-btn hidden">
+            <span id="user-icon" class="user-icon"><svg xmlns="http://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960" width="22px" fill="#FFD43B"><path d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Zm80-80h480v-32q0-11-5.5-20T700-306q-54-27-109-40.5T480-360q-56 0-111 13.5T260-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560Zm0-80Zm0 400Z"/></svg></span>
+            <span id="user-name"></span>
+        </button>
+        <div id="dropdown-menu" class="dropdown-menu">
+            <button id="logout-btn" class="logout-btn">Logout</button>
+        </div>
+      </div>
+    <h1>Welcome to LearnPython</h1>
+    <p>Your free guide to mastering Python — from beginner to expert</p>
+    <div id="start-learning" class="btn">Start Learning</div>
+  </div>
+  <section class="intro-message">
+    <h2>Why Learn Python?</h2>
+    <p>
+      Python is one of the most powerful and beginner-friendly programming languages in the world.
+      It's used in web development, data science, AI, automation, and much more. Whether you're starting
+      your first project or preparing for a tech career, you're in the right place. We will go over basic and advanced concepts, and by the end of this course, you will be able to build your own projects.
+    </p>
+  </section>
+  <section class="features">
+    <div class="feature">
+      <h3>Beginner Friendly</h3>
+      <p>No prior coding experience needed — we start from the basics.</p>
+    </div>
+    <div class="feature">
+      <h3>Interactive Lessons</h3>
+      <p>Practice in real time with code exercises.</p>
+    </div>
+    <div class="feature">
+      <h3>Personalised Learning</h3>
+      <p>Learn with a perosnalised algorithm that adapts to your learning curve.</p>
+    </div>
+  </section>
+  <!-- 🔒 Login/Register Modal -->
+    <div class="modal hidden" id="login-modal">
+        <div class="main">  	
+            <div class="modal-close">
+                <span class="close" id="close-modal">&times;</span>
+            </div>
+            <input type="checkbox" id="chk" aria-hidden="true">
+            
+            <div class="login">
+            <form id="login-form">
+                <label for="chk" aria-hidden="true">Login</label>
+                <input type="email" name="email" placeholder="Email" required="">
+                <input type="password" name="pswd" placeholder="Password" required="">
+                <button>Login</button>
+            </form>
+            </div>
+            <div class="signup">
+                <form id="signup-form">
+                        <label for="chk" aria-hidden="true">Sign up</label>
+                        <input type="text" name="name" placeholder="Name" required="">
+                        <input type="email" name="email" placeholder="Email" required="">
+                        <input type="password" name="pswd" placeholder="Password" required="">
+                        <button>Sign up</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+    <div id="loader" class="loader-overlay">
+        <div class="spinner"></div>
+    </div>
+  
+</body>
+</html>

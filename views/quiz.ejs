@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Learn Python | Quiz</title>
+    <link rel="stylesheet" href="/styles/lessonstyle.css">
+    <link rel="icon" href="/images/logo.ico" type="image/x-icon">
+    <script src="/scripts/redirect.js" type="module" defer></script>
+    <script src="/scripts/questions.js" type="module" defer></script>
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <button id="back-btn" class="home-btn">
+                <span id="back-icon" class="user-icon"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFD43B"><path d="M760-200v-160q0-50-35-85t-85-35H273l144 144-57 56-240-240 240-240 57 56-144 144h367q83 0 141.5 58.5T840-360v160h-80Z"/></svg></span>
+                <span id="back-name">Back</span>
+            </button>
+        </div>
+        <h1 id="quiz-title">Quiz</h1>
+    </header>
+
+    <main>
+        <form id="quiz-form">
+            <div id="questions"></div>
+            <div class="quiz-container">
+            <button id="submit-btn" type="submit" class="button" disabled>Υποβολή Απαντήσεων</button>
+            </div>
+        </form>
+    </main>
+    <div id="loader" class="loader-overlay">
+        <div class="spinner"></div>
+    </div>
+    <div id="messageBoxOverlay">
+        <div id="messageBox">
+          <div id="messageBoxTitle"></div>
+          <div id="messageBoxMessage"></div>
+          <div id="messageBoxButtons"></div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "ekpaideutiko-logismiko",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "exppress": "^0.0.1-security",
+    "express": "^5.1.0",
+    "firebase": "^11.6.1"
+  }
+}
