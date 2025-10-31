@@ -8,7 +8,7 @@ import { getAuth, createUserWithEmailAndPassword,signInWithEmailAndPassword,sign
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyC1HlFV8E_g8N6dgRr1LvtDvZ4TjioCtmo",
+  apiKey: "--",
   authDomain: "ekpaideutiko-logismiko-1e7cd.firebaseapp.com",
   projectId: "ekpaideutiko-logismiko-1e7cd",
   storageBucket: "ekpaideutiko-logismiko-1e7cd.firebasestorage.app",
